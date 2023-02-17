@@ -7,7 +7,8 @@ https://gist.github.com/ihoneymon/652be052a0727ad59601
 * Ctrl + F11
 * Ctrl + Alt + 위또는 아래화살표 (줄복사되는 위치가 다름)
 * 주석처리 Ctrl + /
-* 주ㅏㄹ 자동 정리 Ctrl + Shit + F
+* 줄 자동 정리 Ctrl + Shit + F
+* 자동 임포트 Ctrl + Shit + M
 
 ## 관례
 * 클레스는 대문자로 시작 메서드는 소문자로 시작
